@@ -36,5 +36,5 @@ echo     Done (may show error if already exists - that is OK)
 REM --- Start Spring Boot Backend ---
 echo [3/3] Starting Spring Boot Backend on port 8081...
 echo.
-cd /d "D:\friday\Shuttle_ai"
+cd /d "D:\friday\Shuttle_ai\backend"
 call mvnw.cmd spring-boot:run
